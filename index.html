@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffaed">
+  <meta name="description" content="從零複習攝影期末考：先看圖，再算曝光，最後用一輪自我檢查找出弱點。">
+  <title>歐拉夫的攝影教室｜期末複習</title>
+  <link rel="stylesheet" href="style.css?v=comic-1">
+  <link rel="stylesheet" href="comic.css?v=3">
+  <script src="questions.js?v=tutorial-1" defer></script>
+  <script src="app.js?v=olaf-animation-2" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a id="brand-home" class="brand" href="#home">歐拉夫的攝影教室</a>
+      <a class="top-study" href="#study-title" data-study-target="study-title">全部圖解</a>
+    </header>
+    <main id="main">
+      <section id="home" aria-labelledby="home-title">
+        <div class="cover">
+          <div>
+            <p class="cover-kicker">攝影期末複習</p>
+            <h1 id="home-title" tabindex="-1">跟歐拉夫<br>從零開始</h1>
+            <p>看圖懂觀念，算一題，闔上答案試著說一遍。</p>
+            <a class="comic-button" href="#study-plan">開始 30 分鐘複習</a>
+          </div>
+          <figure class="cover-illustration">
+            <iframe id="olaf-official-animation" class="olaf-official-animation" data-src="https://giphy.com/embed/z9Ed7UK0uiuQXW8GR5" title="Peanuts 官方動畫：戴藍帽的歐拉夫走路" width="480" height="480" hidden></iframe>
+            <img class="cover-art" src="olaf-animation.webp" width="768" height="512" alt="手繪動畫風的歐拉夫，戴著藍帽坐在草地上抱著相機。">
+            <figcaption class="cover-sources">
+              <button id="olaf-animation-toggle" type="button" aria-controls="olaf-official-animation" hidden>播放動圖</button>
+              <a href="https://giphy.com/stickers/peanuts-dog-snoopy-olaf-z9Ed7UK0uiuQXW8GR5">Peanuts 官方動圖</a>
+              <a href="https://www.youtube.com/watch?v=NQX3VbT8c9c">看《史努比秀》片段</a>
+            </figcaption>
+          </figure>
+        </div>
+        <section id="study-plan" class="study-plan" aria-labelledby="plan-title">
+          <div class="plan-heading">
+            <div><h2 id="plan-title">30 分鐘考前路線</h2><p>每段先看對照圖，再用自己的話講出差在哪。</p></div>
+            <span class="olaf-stamp" aria-hidden="true"></span>
+          </div>
+          <ol class="plan-steps">
+            <li><span class="step-time">10 分鐘</span><div><h3>先懂亮暗，再練換算</h3><p>先說出每個設定會改變什麼，再遮住答案數檔。</p><div class="plan-links"><a href="#basics" data-study-target="basics">曝光三要素</a><a href="#exposure" data-study-target="exposure">模式與換算</a></div></div></li>
+            <li><span class="step-time">15 分鐘</span><div><h3>看圖說差別</h3><p>先說畫面變了什麼，再說是哪個設定、光線或鏡頭造成的。</p><div class="plan-links"><a href="#white-balance" data-study-target="white-balance">白平衡</a><a href="#lighting" data-study-target="lighting">打燈</a><a href="#video-format" data-study-target="video-format">錄影格式</a><a href="#framing" data-study-target="framing">運鏡與景別</a><a href="#camera-types" data-study-target="camera-types">相機</a></div></div></li>
+            <li><span class="step-time">5 分鐘</span><div><h3>不看答案說一遍</h3><p>說不出原因的才回看。隔天用 5 分鐘重做卡住的題。</p><div class="plan-links"><a href="#recall" data-study-target="recall">口頭自我檢查</a><a href="#practice" data-study-target="practice">做題與看解析</a></div></div></li>
+          </ol>
+          <p class="quick-plan"><strong>只剩 10 分鐘？</strong>曝光換算 4 分鐘、白平衡和打燈 3 分鐘、運鏡和景別 3 分鐘。</p>
+        </section>
+        <section class="study" aria-labelledby="study-title">
+          <h2 id="study-title" tabindex="-1">觀念圖解</h2>
+          <div class="study-topics">
+            <details id="basics" class="study-card">
+              <summary>光圈、快門、ISO</summary>
+              <div class="study-body">
+                <div class="study-diagrams">
+                  <figure class="concept-figure">
+                    <figcaption><h3>光圈｜開口多大</h3><p>F 值越小，開口越大，背景越容易模糊。</p></figcaption>
+                    <div class="concept-pair">
+                      <div class="concept-sample">
+                        <div class="example-frame example-portrait portrait-soft" aria-hidden="true"><span class="portrait-backdrop"></span><span class="portrait-person"></span><span class="aperture-symbol"></span></div>
+                        <p><strong>F2.8 大光圈</strong><span>背景較模糊</span></p>
+                      </div>
+                      <div class="concept-sample">
+                        <div class="example-frame example-portrait portrait-sharp" aria-hidden="true"><span class="portrait-backdrop"></span><span class="portrait-person"></span><span class="aperture-symbol"></span></div>
+                        <p><strong>F8 小光圈</strong><span>背景較清楚</span></p>
+                      </div>
+                    </div>
+                  </figure>
+                  <figure class="concept-figure">
+                    <figcaption><h3>快門｜拍了多久</h3><p>曝光時間越短，越容易把動作拍清楚。</p></figcaption>
+                    <div class="concept-pair">
+                      <div class="concept-sample">
+                        <div class="example-frame example-motion motion-fast" aria-hidden="true"><span class="moving-ball"></span></div>
+                        <p><strong>1/500 秒・快</strong><span>球的輪廓較清楚</span></p>
+                      </div>
+                      <div class="concept-sample">
+                        <div class="example-frame example-motion motion-slow" aria-hidden="true"><span class="moving-ball"></span></div>
+                        <p><strong>1/60 秒・慢</strong><span>球會留下拖影</span></p>
+                      </div>
+                    </div>
+                    <div class="exam-note">
+                      <div class="shutter-split">
+                        <span><i class="map-camera" aria-hidden="true"></i>相機在晃</span>
+                        <span><i class="shutter-subject" aria-hidden="true"></i>主體在動</span>
+                      </div>
+                      <p><strong>安全快門 ≈ 1／焦距</strong>。50 mm 約 1/50 秒，主要防手震；拍移動主體可能還要更快。</p>
+                    </div>
+                  </figure>
+                  <figure class="concept-figure">
+                    <figcaption><h3>ISO｜畫面亮度與雜訊</h3><p>光圈、快門固定時，提高 ISO 會讓畫面變亮，也可能更粗糙。</p></figcaption>
+                    <div class="concept-pair">
+                      <div class="concept-sample">
+                        <div class="example-frame example-iso iso-low" aria-hidden="true"><span class="night-scene"><i></i></span></div>
+                        <p><strong>ISO 100・低</strong><span>較暗、顆粒較少</span></p>
+                      </div>
+                      <div class="concept-sample">
+                        <div class="example-frame example-iso iso-high" aria-hidden="true"><span class="night-scene"><i></i></span></div>
+                        <p><strong>ISO 3200・高</strong><span>較亮、顆粒較明顯</span></p>
+                      </div>
+                    </div>
+                  </figure>
+                </div>
+                <details class="concept-reasons">
+                  <summary>為什麼會這樣？</summary>
+                  <dl class="study-terms">
+                    <div><dt>光圈</dt><dd>同一焦距下，F 值是焦距除以有效開口直徑。下面的開口越大，算出的 F 值就越小，也通常更容易把背景拍模糊。</dd></div>
+                    <div><dt>快門</dt><dd>球在曝光期間還在移動。1/60 秒裡球走得比 1/500 秒更遠，這段移動便會一起被記下來。</dd></div>
+                    <div><dt>ISO</dt><dd>可以先把提高 ISO 想成把影像訊號調大。暗處原本微弱的訊號和雜訊都可能更明顯，進光量由光圈與快門決定。</dd></div>
+                  </dl>
+                  <p class="study-example"><strong>拍奔跑的人</strong>｜先用較快快門。畫面變暗時，再考慮開大光圈或提高 ISO。</p>
+                </details>
+                <p class="study-source">講義第 4–12 頁</p>
+              </div>
+            </details>
+            <details id="white-balance" class="study-card">
+              <summary>白平衡與色溫</summary>
+              <div class="study-body">
+                <figure class="concept-figure">
+                  <figcaption><h3>同一張白紙，三種相機設定</h3></figcaption>
+                  <div class="wb-comparison">
+                    <p class="wb-light-label">三張都用同一盞 3300 K 的燈</p>
+                    <div class="concept-pair concept-trio">
+                      <div class="concept-sample"><div class="example-frame wb-shot wb-cool" aria-hidden="true"><span class="wb-paper"></span><span class="wb-cup"></span></div><p><strong>相機 2500 K</strong><span>偏藍、較冷</span></p></div>
+                      <div class="concept-sample"><div class="example-frame wb-shot wb-neutral" aria-hidden="true"><span class="wb-paper"></span><span class="wb-cup"></span></div><p><strong>相機 3300 K</strong><span>接近白色</span></p></div>
+                      <div class="concept-sample"><div class="example-frame wb-shot wb-warm" aria-hidden="true"><span class="wb-paper"></span><span class="wb-cup"></span></div><p><strong>相機 5600 K</strong><span>偏黃、較暖</span></p></div>
+                    </div>
+                  </div>
+                  <p class="concept-note">要跟光源比：相機設 3300 K，換到 5600 K 的光源，畫面就偏冷。</p>
+                </figure>
+                <details class="concept-reasons">
+                  <summary>為什麼會這樣？</summary>
+                  <p>白平衡用來校正光源的偏色。同一盞燈下，相機設定高於環境色溫會偏暖，低於環境會偏冷，接近環境時白紙較接近白色。</p>
+                </details>
+                <p class="study-source">講義第 13–16 頁</p>
+              </div>
+            </details>
+            <details id="exposure" class="study-card">
+              <summary>拍攝模式與曝光換算</summary>
+              <div class="study-body">
+                <figure class="concept-figure">
+                  <figcaption><h3>少一檔，再補一檔</h3><p>同一場景，ISO 固定。</p></figcaption>
+                  <div class="concept-pair concept-trio exposure-steps">
+                    <div class="concept-sample"><div class="example-frame exposure-shot" aria-hidden="true"><span class="exposure-scene"></span></div><p><strong>原本亮度</strong><span>F4 · 1/60 秒</span></p></div>
+                    <div class="concept-sample"><div class="example-frame exposure-shot exposure-dark" aria-hidden="true"><span class="exposure-scene"></span></div><p><strong>縮光圈，變暗</strong><span>F5.6 · 1/60 秒</span><span class="exposure-delta delta-less">−1 檔</span></p></div>
+                    <div class="concept-sample"><div class="example-frame exposure-shot" aria-hidden="true"><span class="exposure-scene"></span></div><p><strong>放慢快門，補回</strong><span>F5.6 · 1/30 秒</span><span class="exposure-delta delta-more">+1 檔</span></p></div>
+                  </div>
+                  <p class="exposure-total"><strong>−1 ＋ 1 ＝ 0 檔變化</strong>，亮度回到原本。</p>
+                  <p class="concept-note">亮度相同，慢快門仍容易有拖影，小光圈會讓背景較清楚。</p>
+                </figure>
+                <div class="exam-note">
+                  <strong>一檔差多少？</strong>
+                  <div class="stop-meter">
+                    <span><i class="stop-half" aria-hidden="true"></i>−1 檔 · 半倍</span>
+                    <span><i class="stop-base" aria-hidden="true"></i>原本 · 1 倍</span>
+                    <span><i class="stop-double" aria-hidden="true"></i>＋1 檔 · 2 倍</span>
+                  </div>
+                  <p>少兩檔，進光量只剩四分之一。</p>
+                </div>
+                <figure class="concept-figure study-addition">
+                  <figcaption><h3>相鄰一格就是一檔</h3></figcaption>
+                  <table class="exposure-ruler">
+                    <thead><tr><td></td><th scope="col">起點</th><th scope="col">走 1 格</th><th scope="col">走 2 格</th></tr></thead>
+                    <tbody>
+                      <tr><th scope="row">光圈</th><td>F4</td><td>F5.6</td><td>F8</td></tr>
+                      <tr><th scope="row">快門</th><td>1/60 秒</td><td>1/30 秒</td><td>1/15 秒</td></tr>
+                    </tbody>
+                  </table>
+                  <p class="concept-note">往右每格：光圈少一檔，快門補一檔。ISO 固定，三欄亮度相同。</p>
+                  <div class="third-stop" aria-label="從 F4 到 F5.6 共三個三分之一檔">
+                    <strong>F4</strong><span>F4.5</span><span>F5</span><strong>F5.6</strong>
+                  </div>
+                  <p class="concept-note">上表一格是整檔。講義小刻度每格 ⅓ 檔，往右按 3 次才是一檔。ISO 100 → 200 → 400 也是每格一檔。</p>
+                </figure>
+                <figure class="concept-figure study-addition">
+                  <figcaption><h3>拍攝模式｜誰決定哪個設定？</h3></figcaption>
+                  <div class="concept-pair">
+                    <div class="concept-sample mode-card">
+                      <h4>A／Av <span>光圈優先</span></h4>
+                      <div class="example-frame example-portrait portrait-soft" aria-hidden="true"><span class="portrait-backdrop"></span><span class="portrait-person"></span></div>
+                      <p><span class="mode-choice">我選</span> 光圈</p><p><span class="mode-auto">相機配</span> 快門</p>
+                      <p class="mode-use">例：人像要背景模糊</p>
+                    </div>
+                    <div class="concept-sample mode-card">
+                      <h4>S／Tv <span>快門優先</span></h4>
+                      <div class="example-frame example-motion" aria-hidden="true"><span class="moving-ball"></span></div>
+                      <p><span class="mode-choice">我選</span> 快門</p><p><span class="mode-auto">相機配</span> 光圈</p>
+                      <p class="mode-use">例：讓移動中的球清楚</p>
+                    </div>
+                  </div>
+                </figure>
+                <div class="exam-note">
+                  <strong>曝光補償｜改相機的亮度目標</strong>
+                  <div class="ev-meter"><span>−1 EV · 拍暗</span><span>0 EV · 原測光</span><span>＋1 EV · 拍亮</span></div>
+                  <p>用自動曝光時，＋1 EV 就是請相機拍亮一檔。</p>
+                </div>
+                <details class="concept-reasons">
+                  <summary>看 AUTO／P／M 與 ISO 的補法</summary>
+                  <p><strong>AUTO</strong> 全自動。<strong>P</strong> 相機搭光圈和快門，你仍可調 ISO、補償等。<strong>M</strong> 光圈、快門和 ISO 可手動設定。</p>
+                  <p>若快門固定，縮小一檔光圈後，可將 ISO 100 提到 200 補回畫面亮度。</p>
+                </details>
+                <p class="study-source">講義第 17–24 頁</p>
+              </div>
+            </details>
+            <details id="lighting" class="study-card">
+              <summary>光質、光位與三點打燈</summary>
+              <div class="study-body">
+                <figure class="concept-figure">
+                  <figcaption><h3>拍訪談時，燈放哪裡？</h3><p>俯視圖：相機在前，人物面向鏡頭。</p></figcaption>
+                  <div class="lighting-map" role="img" aria-label="人物在中央面向下方的相機。主光在左前方，補光在右前方，背光在人物後方。三盞燈都朝人物打光。">
+                    <span class="light-ray key-ray" aria-hidden="true"></span><span class="light-ray fill-ray" aria-hidden="true"></span><span class="light-ray rim-ray" aria-hidden="true"></span>
+                    <span class="light-mark key-mark" aria-hidden="true"><i></i>主光</span><span class="light-mark fill-mark" aria-hidden="true"><i></i>補光</span><span class="light-mark rim-mark" aria-hidden="true"><i></i>背光</span>
+                    <span class="light-subject" aria-hidden="true">人物</span><span class="light-camera" aria-hidden="true"><i class="map-camera"></i>相機</span>
+                  </div>
+                  <div class="concept-pair concept-trio lighting-portraits">
+                    <div class="concept-sample"><div class="example-frame lighting-portrait portrait-key" aria-hidden="true"><span class="portrait-person"><i></i></span></div><p><strong>只開主光</strong><span>一側有陰影</span></p></div>
+                    <div class="concept-sample"><div class="example-frame lighting-portrait portrait-fill" aria-hidden="true"><span class="portrait-person"><i></i></span></div><p><strong>再加補光</strong><span>暗面變亮</span></p></div>
+                    <div class="concept-sample"><div class="example-frame lighting-portrait portrait-rim" aria-hidden="true"><span class="portrait-person"><i></i></span></div><p><strong>再加背光</strong><span>邊緣亮起</span></p></div>
+                  </div>
+                  <p class="concept-note">圖中左側是示例，主光也可以放右前方，補光放另一側。</p>
+                </figure>
+                <figure class="concept-figure study-addition">
+                  <figcaption><h3>訪談的主光放哪側？</h3><p>黃色是主光。先找人物中線，再看相機在哪一邊。</p></figcaption>
+                  <div class="concept-pair">
+                    <div class="concept-sample"><div class="key-side far-key" role="img" aria-label="相機在人臉中線右側，主光從左前方照向人物"><i class="key-axis"></i><i class="key-person"></i><i class="key-beam"></i><i class="key-lamp"></i><i class="map-camera"></i></div><p><strong>遠側主光</strong><span>主光和相機在中線兩邊</span></p></div>
+                    <div class="concept-sample"><div class="key-side near-key" role="img" aria-label="相機和主光都在人臉中線右側"><i class="key-axis"></i><i class="key-person"></i><i class="key-beam"></i><i class="key-lamp"></i><i class="map-camera"></i></div><p><strong>近側主光</strong><span>主光和相機在中線同側</span></p></div>
+                  </div>
+                  <p class="concept-note">講義的訪談配置通常用遠側主光、近側補光；兩盞前燈各約 45°，補光比主光弱。</p>
+                </figure>
+                <details class="concept-reasons">
+                  <summary>看光質、光位與控光配件</summary>
+                  <p>主光從前側打出立體感，另一側用較弱的補光留住暗部細節，背光讓人物和背景分開。</p>
+                  <div class="concept-pair">
+                    <div class="concept-sample"><div class="shadow-demo shadow-hard" aria-hidden="true"><i></i></div><p><strong>硬光</strong><span>影邊清楚</span></p></div>
+                    <div class="concept-sample"><div class="shadow-demo shadow-soft" aria-hidden="true"><i></i></div><p><strong>柔光</strong><span>影邊漸淡</span></p></div>
+                  </div>
+                  <p>正面光較平、側光明暗反差大、前側光較有層次；頂光由上打、底光由下打。</p>
+                  <p>同一盞燈靠近，對人物看起來更大，陰影邊緣通常更柔。柔光罩或反射可柔化；旗板、遮光板、蜂巢可限制照射範圍。</p>
+                </details>
+                <p class="study-source">講義第 25–41 頁</p>
+              </div>
+            </details>
+            <details id="video-format" class="study-card">
+              <summary>解析度、幀率與快門角度</summary>
+              <div class="study-body">
+                <div class="study-diagrams">
+                  <figure class="concept-figure">
+                    <figcaption><h3>解析度｜畫面有多少像素</h3><p>同樣大的畫框，像素越多，格子就越密。</p></figcaption>
+                    <div class="concept-pair">
+                      <div class="concept-sample"><div class="example-frame resolution-frame" aria-hidden="true"><span class="pixel-grid grid-720"></span></div><p><strong>720p</strong><span>1280 × 720 像素</span></p></div>
+                      <div class="concept-sample"><div class="example-frame resolution-frame" aria-hidden="true"><span class="pixel-grid grid-1080"></span></div><p><strong>1080p</strong><span>1920 × 1080 像素</span></p></div>
+                    </div>
+                    <details class="concept-reasons">
+                      <summary>講義解析度速查</summary>
+                      <dl class="quick-reference"><div><dt>SD 480p</dt><dd>640 × 480</dd></div><div><dt>HD 720p</dt><dd>1280 × 720</dd></div><div><dt>FHD 1080p</dt><dd>1920 × 1080</dd></div><div><dt>QHD 1440p</dt><dd>2560 × 1440</dd></div><div><dt>UHD 4K</dt><dd>3840 × 2160</dd></div></dl>
+                      <p>講義把 QHD 列作 2K；讀題時以像素尺寸為準。</p>
+                    </details>
+                  </figure>
+                  <figure class="concept-figure">
+                    <figcaption><h3>幀率｜一秒拍幾張</h3><p>取同一段 0.1 秒，畫格大小相同。</p></figcaption>
+                    <div class="frame-examples">
+                      <div class="frame-row"><strong>30 fps · 3 格</strong><div class="frame-strip frames-30" aria-hidden="true"><i></i><i></i><i></i></div></div>
+                      <div class="frame-row"><strong>60 fps · 6 格</strong><div class="frame-strip frames-60" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                    </div>
+                    <p class="concept-note">1080 60p＝1920 × 1080、每秒 60 格，p 表示逐行掃描。</p>
+                    <p class="concept-note">幀率決定一秒拍幾張，快門時間影響每張的動作模糊。</p>
+                  </figure>
+                </div>
+                <div class="exam-note">
+                  <strong>180° 快門｜彩色半格就是曝光時間</strong>
+                  <div class="angle-grid">
+                    <div><span>30 fps · 1/60 秒</span><i class="angle-bar" aria-hidden="true"></i></div>
+                    <div><span>60 fps · 1/120 秒</span><i class="angle-bar angle-bar-60" aria-hidden="true"></i></div>
+                  </div>
+                  <p>180° 的快門時間＝1 ÷（幀率 × 2）。同樣幀率下，角度越小，曝光時間越短。</p>
+                </div>
+                <p class="study-source">講義第 42–45 頁</p>
+              </div>
+            </details>
+            <details id="framing" class="study-card">
+              <summary>運鏡與景別</summary>
+              <div class="study-body">
+                <figure class="concept-figure">
+                  <figcaption><h3>看相機有沒有換位置</h3><p>相機換位置時，空心是起點，實心是終點。</p></figcaption>
+                  <div class="concept-pair movement-grid">
+                    <div class="concept-sample"><div class="example-frame move-map move-pan" aria-hidden="true"><span class="rotation-path"></span><i class="map-camera move-camera"></i><span class="rotation-pivot"></span></div><p><strong>橫搖 Pan</strong><span>俯視・原地左右轉</span></p></div>
+                    <div class="concept-sample"><div class="example-frame move-map move-tilt" aria-hidden="true"><span class="rotation-path"></span><i class="map-camera move-camera"></i><span class="rotation-pivot"></span></div><p><strong>直搖 Tilt</strong><span>側視・原地上下轉</span></p></div>
+                    <div class="concept-sample"><div class="example-frame move-map move-dolly" aria-hidden="true"><span class="move-subject"></span><i class="map-camera move-camera camera-start"></i><span class="move-arrow">↑</span><i class="map-camera move-camera camera-end"></i></div><p><strong>推進 Dolly In</strong><span>整台相機朝人物移動</span></p></div>
+                    <div class="concept-sample"><div class="example-frame move-map move-zoom" aria-hidden="true"><span class="zoom-frame"></span><span class="move-subject"></span><i class="map-camera move-camera"></i></div><p><strong>變焦 Zoom</strong><span>相機不動，改焦距</span></p></div>
+                    <div class="concept-sample"><div class="example-frame move-map move-truck" aria-hidden="true"><span class="move-subject"></span><i class="map-camera move-camera camera-start"></i><span class="move-arrow">→</span><i class="map-camera move-camera camera-end"></i></div><p><strong>橫移 Truck</strong><span>整台相機往旁邊移</span></p></div>
+                    <div class="concept-sample"><div class="example-frame move-map move-arc" aria-hidden="true"><span class="move-subject"></span><span class="arc-path"></span><i class="map-camera move-camera camera-start"></i><i class="map-camera move-camera camera-end"></i></div><p><strong>弧線移動 Arc</strong><span>繞著人物移動</span></p></div>
+                  </div>
+                </figure>
+                <figure class="concept-figure shot-comparison">
+                  <figcaption><h3>景別｜同一個人，取景到哪裡</h3></figcaption>
+                  <div class="concept-pair concept-trio">
+                    <div class="concept-sample">
+                      <div class="example-frame shot-frame shot-full" aria-hidden="true"><span class="shot-person"><i class="shot-head"></i><i class="shot-torso"></i><i class="shot-legs"></i></span></div>
+                      <p><strong>全身景 <abbr title="Full Shot">FS</abbr></strong><span>頭到腳</span></p>
+                    </div>
+                    <div class="concept-sample">
+                      <div class="example-frame shot-frame shot-waist" aria-hidden="true"><span class="shot-person"><i class="shot-head"></i><i class="shot-torso"></i><i class="shot-legs"></i></span></div>
+                      <p><strong>中景 <abbr title="Medium Shot">MS</abbr></strong><span>腰以上</span></p>
+                    </div>
+                    <div class="concept-sample">
+                      <div class="example-frame shot-frame shot-chest" aria-hidden="true"><span class="shot-person"><i class="shot-head"></i><i class="shot-torso"></i><i class="shot-legs"></i></span></div>
+                      <p><strong>中近景 <abbr title="Medium Close-Up">MCU</abbr></strong><span>胸以上</span></p>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="concept-figure study-addition">
+                  <figcaption><h3>從校園到教室｜三種看法</h3></figcaption>
+                  <div class="concept-pair concept-trio story-sequence">
+                    <div class="concept-sample">
+                      <div class="example-frame story-shot story-els" aria-hidden="true"><i class="story-hills"></i><i class="story-school"></i><i class="story-person"></i></div>
+                      <p><strong>大遠景 <abbr title="Extreme Long Shot">ELS</abbr></strong><span>景佔大部分，人很小</span></p>
+                    </div>
+                    <div class="concept-sample">
+                      <div class="example-frame story-shot story-establish" aria-hidden="true"><i class="story-door"></i><i class="story-window"></i><b class="story-sign">教室</b></div>
+                      <p><strong>定場鏡頭</strong><span>「在哪？」教室門口</span></p>
+                    </div>
+                    <div class="concept-sample">
+                      <div class="example-frame story-shot story-master" aria-hidden="true"><i class="story-board"></i><i class="story-table"></i><i class="story-person"></i><i class="story-person"></i><b class="story-action">同桌交作業</b></div>
+                      <p><strong>主要鏡頭</strong><span>「誰在哪裡做什麼？」一鏡看清</span></p>
+                    </div>
+                  </div>
+                  <p class="concept-note">大遠景看取景範圍；定場和主要鏡頭看用途。同一鏡可以兼具兩種用途。</p>
+                </figure>
+                <details class="concept-reasons">
+                  <summary>補看腿上、膝上、特寫</summary>
+                  <div class="concept-pair concept-trio">
+                    <div class="concept-sample"><div class="example-frame shot-frame shot-knee" aria-hidden="true"><span class="shot-person"><i class="shot-head"></i><i class="shot-torso"></i><i class="shot-legs"></i></span></div><p><strong>MFS</strong><span>膝以上</span></p></div>
+                    <div class="concept-sample"><div class="example-frame shot-frame shot-cowboy" aria-hidden="true"><span class="shot-person"><i class="shot-head"></i><i class="shot-torso"></i><i class="shot-legs"></i></span></div><p><strong>CS</strong><span>大腿以上</span></p></div>
+                    <div class="concept-sample"><div class="example-frame shot-frame shot-close" aria-hidden="true"><span class="shot-person"><i class="shot-head"></i><i class="shot-torso"></i><i class="shot-legs"></i></span></div><p><strong>CU</strong><span>臉部特寫</span></p></div>
+                  </div>
+                  <p>ECU 是更近的局部特寫，例如只看眼睛。WS 是寬廣取景；FS 的辨認重點是頭到腳都入鏡。</p>
+                  <p class="study-example"><strong>拍人走進教室</strong>｜先用遠景交代地點，再用全身景看動作，最後用中近景看表情。</p>
+                </details>
+                <p class="study-source">講義第 46–55 頁</p>
+              </div>
+            </details>
+            <details id="camera-types" class="study-card">
+              <summary>相機分類與感光元件</summary>
+              <div class="study-body">
+                <div class="study-diagrams">
+                  <figure class="concept-figure">
+                    <figcaption><h3>機身｜有沒有反光鏡</h3><p>黃線是構圖時的光路。</p></figcaption>
+                    <div class="concept-pair">
+                      <div class="concept-sample">
+                        <div class="example-frame camera-cutaway cutaway-slr" role="img" aria-label="單眼反光相機剖面。光由左方進入，在中央碰到反光鏡後往上反射到觀景窗。感光元件位於右側。">
+                          <i class="cutaway-lens"></i><i class="cutaway-body"></i><i class="cutaway-ray"></i><i class="cutaway-mirror"></i><i class="cutaway-finder"></i><i class="cutaway-sensor"></i>
+                          <span class="cutaway-label label-finder">觀景窗</span><span class="cutaway-label label-mirror">反光鏡</span><span class="cutaway-label label-sensor">感光元件</span><i class="mirror-leader"></i>
+                        </div>
+                        <p><strong>單眼反光</strong><span>光折向觀景窗</span></p>
+                      </div>
+                      <div class="concept-sample">
+                        <div class="example-frame camera-cutaway cutaway-mirrorless" role="img" aria-label="無反相機剖面。光由左方進入，直達右側的感光元件。">
+                          <i class="cutaway-lens"></i><i class="cutaway-body"></i><i class="cutaway-ray"></i><i class="cutaway-sensor"></i>
+                          <span class="cutaway-label label-sensor">感光元件</span>
+                        </div>
+                        <p><strong>無反</strong><span>光直達感光元件</span></p>
+                      </div>
+                    </div>
+                  </figure>
+                  <figure class="concept-figure">
+                    <figcaption><h3>感光元件｜接收影像的面積</h3></figcaption>
+                    <div class="concept-pair">
+                      <div class="concept-sample"><div class="example-frame sensor-comparison" aria-hidden="true"><i class="sensor-chip sensor-full"></i></div><p><strong>全片幅</strong><span>感光元件較大</span></p></div>
+                      <div class="concept-sample"><div class="example-frame sensor-comparison" aria-hidden="true"><i class="sensor-chip sensor-crop"></i></div><p><strong>APS-C</strong><span>感光元件較小</span></p></div>
+                    </div>
+                  </figure>
+                </div>
+                <p class="concept-note">全片幅是感光元件大小，無反是機身結構，像素數要另外看。</p>
+                <p class="study-source">講義第 2–3 頁</p>
+                <details class="concept-reasons">
+                  <summary>補看攝錄影機按鍵</summary>
+                  <p><strong>Panasonic AG-AC160 AP</strong> 可按位置分組記。</p>
+                  <div class="camcorder-map" role="img" aria-label="示意攝錄影機。左是鏡頭，中間是機身，右後方是收音與播放區。"><span>鏡頭</span><span>機身</span><span>機尾</span></div>
+                  <dl class="quick-reference"><div><dt>鏡頭</dt><dd>變焦、對焦、手動光圈</dd></div><div><dt>機身</dt><dd>ND 減光、增益、白平衡、快門</dd></div><div><dt>機身輔助</dt><dd>防手震、斑馬紋、色條、時間碼</dd></div><div><dt>收音與播放</dt><dd>收音模式、音軌、音量、播放</dd></div></dl>
+                  <p class="study-source">講義第 56–57 頁；實機位置以第 57 頁標示為準。</p>
+                </details>
+              </div>
+            </details>
+          </div>
+        </section>
+        <details id="recall" class="practice-panel recall-panel">
+          <summary>小狗的 5 分鐘口頭自我檢查</summary>
+          <div class="practice-content">
+            <p>先說答案和一個理由，再點開核對。</p>
+            <details class="recall-item"><summary>F4 改 F8、ISO 不動，1/60 秒要改多少？</summary><p><strong>1/15 秒。</strong>光圈少兩檔，曝光時間加兩檔。<a href="#exposure" data-study-target="exposure">回看數檔尺</a></p></details>
+            <details class="recall-item"><summary>拍跑步想凍結動作，選 A／Av 還是 S／Tv？</summary><p><strong>S／Tv。</strong>先自己定快門，相機搭光圈。<a href="#exposure" data-study-target="exposure">回看並排圖</a></p></details>
+            <details class="recall-item"><summary>燈光 3300 K、相機設 5600 K，畫面偏哪邊？</summary><p><strong>偏暖。</strong>相機設定比光源高。<a href="#white-balance" data-study-target="white-balance">回看白紙</a></p></details>
+            <details class="recall-item"><summary>主光、補光、背光各改變哪裡？</summary><p><strong>主光定亮面，補光提暗面，背光勾邊。</strong><a href="#lighting" data-study-target="lighting">回看逐盞開燈</a></p></details>
+            <details class="recall-item"><summary>原地向左轉是什麼運鏡？交代場景在哪裡是哪種鏡頭？</summary><p><strong>橫搖 Pan、定場鏡頭。</strong>一題問相機怎麼動，一題問畫面有什麼用途。<a href="#framing" data-study-target="framing">回看鏡頭圖</a></p></details>
+          </div>
+        </details>
+        <details id="practice" class="practice-panel">
+          <summary>讀完想練習</summary>
+          <div class="practice-content">
+        <p id="bank-count" class="subtle">60 道練習題</p>
+        <button id="start-tutorial" class="primary tutorial-start">看提示練 5 題</button>
+        <fieldset class="levels"><legend>選擇難度</legend>
+          <label class="level"><input type="radio" name="level" value="1" checked><span><strong>簡單</strong><small>觀念辨識</small></span></label>
+          <label class="level"><input type="radio" name="level" value="2"><span><strong>中等</strong><small>情境判斷</small></span></label>
+          <label class="level"><input type="radio" name="level" value="3"><span><strong>困難</strong><small>曝光換算</small></span></label>
+        </fieldset>
+        <div class="setup">
+          <label>主題<select id="topic"><option value="all">全部主題</option></select></label>
+          <label>題數<select id="length"><option value="10">10 題</option><option value="20">20 題</option><option value="all">全部</option></select></label>
+          <button id="start" class="primary">開始練習</button>
+        </div>
+        <p id="availability" class="subtle" aria-live="polite"></p>
+        <div class="notebook">
+          <div><h2>錯題暗房</h2><p id="mistake-count" class="subtle">目前沒有錯題</p></div>
+          <button id="practice-mistakes" class="secondary" disabled>重練所有錯題</button>
+        </div>
+        <p id="storage-note" class="subtle">錯題保存在這個瀏覽器。</p>
+          </div>
+        </details>
+        <footer class="study-footer">複習方法參考 <a href="https://journals.sagepub.com/doi/10.1177/1529100612453266">Dunlosky 等人（2013）</a>的提取練習與間隔複習。</footer>
+      </section>
+      <section id="play" hidden aria-labelledby="question-title">
+        <div class="playbar"><button class="text-button" id="exit">回首頁</button><span id="mode-label"></span><span id="score"></span></div>
+        <div id="monitor" class="monitor" data-verdict="pending">
+          <div class="progress-info"><span id="progress-text"></span><span id="combo"></span></div>
+          <progress id="progress" value="0" max="10" aria-label="本輪進度"></progress>
+          <article>
+            <p id="question-topic" class="topic-label"></p>
+            <h1 id="question-title" tabindex="-1" aria-describedby="question-hint"></h1>
+            <p id="question-hint" class="question-hint" hidden></p>
+            <div id="options" class="options" role="group" aria-labelledby="question-title"></div>
+            <div id="feedback" class="feedback" hidden>
+              <div role="status"><h2 id="feedback-title"></h2><p id="explanation"></p></div>
+              <div id="reference" class="reference"></div>
+              <button id="next" class="primary" hidden>下一題</button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="result" hidden aria-labelledby="result-title">
+        <div class="result-heading">
+          <h1 id="result-title" tabindex="-1">本輪成績</h1><p id="result-copy" class="subtle"></p>
+          <dl class="stats"><div><dt>答對</dt><dd id="result-correct"></dd></div><div><dt>正確率</dt><dd id="result-rate"></dd></div><div><dt>最高連對</dt><dd id="result-combo"></dd></div><div><dt>積分</dt><dd id="result-score"></dd></div></dl>
+        </div>
+        <div class="result-actions"><button id="retry" class="primary">重練本輪錯題</button><button id="again" class="secondary">同條件再練一輪</button><button id="go-home" class="text-button">回首頁</button></div>
+        <h2>逐題回顧</h2><div id="review"></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
