@@ -7,7 +7,7 @@
   <meta name="description" content="從零複習攝影期末考：先看圖，再算曝光，最後用一輪自我檢查找出弱點。">
   <title>歐拉夫的攝影教室｜期末複習</title>
   <link rel="stylesheet" href="style.css?v=comic-1">
-  <link rel="stylesheet" href="comic.css?v=4">
+  <link rel="stylesheet" href="comic.css?v=5">
   <script src="questions.js?v=tutorial-1" defer></script>
   <script src="app.js?v=olaf-animation-2" defer></script>
 </head>
@@ -145,6 +145,7 @@
                   <p class="study-example"><strong>拍奔跑的人</strong>｜先用較快快門。畫面變暗時，再考慮開大光圈或提高 ISO。</p>
                 </details>
                 <p class="study-source">講義第 4–12 頁</p>
+                <a class="study-return" href="#study-plan">回複習路線</a>
               </div>
             </details>
             <details id="white-balance" class="study-card">
@@ -153,20 +154,20 @@
                 <figure class="concept-figure">
                   <figcaption><h3>同一張白紙，三種相機設定</h3></figcaption>
                   <div class="wb-comparison">
-                    <p class="wb-light-label">三張都用同一盞 3300 K 的燈</p>
                     <div class="concept-pair concept-trio">
-                      <div class="concept-sample"><div class="example-frame wb-shot wb-cool" aria-hidden="true"><span class="wb-paper"></span><span class="wb-cup"></span></div><p><strong>相機 2500 K</strong><span>偏藍、較冷</span></p></div>
-                      <div class="concept-sample"><div class="example-frame wb-shot wb-neutral" aria-hidden="true"><span class="wb-paper"></span><span class="wb-cup"></span></div><p><strong>相機 3300 K</strong><span>接近白色</span></p></div>
-                      <div class="concept-sample"><div class="example-frame wb-shot wb-warm" aria-hidden="true"><span class="wb-paper"></span><span class="wb-cup"></span></div><p><strong>相機 5600 K</strong><span>偏黃、較暖</span></p></div>
+                      <div class="concept-sample"><div class="example-frame wb-shot wb-cool"><span class="wb-settings"><span>燈光 <b>3300 K</b></span><span>相機 <b>2500 K</b></span></span><span class="wb-paper" aria-hidden="true"></span><span class="wb-cup" aria-hidden="true"></span></div><p><strong>偏藍、較冷</strong></p></div>
+                      <div class="concept-sample"><div class="example-frame wb-shot wb-neutral"><span class="wb-settings"><span>燈光 <b>3300 K</b></span><span>相機 <b>3300 K</b></span></span><span class="wb-paper" aria-hidden="true"></span><span class="wb-cup" aria-hidden="true"></span></div><p><strong>接近白色</strong></p></div>
+                      <div class="concept-sample"><div class="example-frame wb-shot wb-warm"><span class="wb-settings"><span>燈光 <b>3300 K</b></span><span>相機 <b>5600 K</b></span></span><span class="wb-paper" aria-hidden="true"></span><span class="wb-cup" aria-hidden="true"></span></div><p><strong>偏黃、較暖</strong></p></div>
                     </div>
                   </div>
-                  <p class="concept-note">要跟光源比：相機設 3300 K，換到 5600 K 的光源，畫面就偏冷。</p>
+                  <p class="concept-note">比兩個數字：相機低於燈光就偏冷，高於燈光就偏暖。</p>
                 </figure>
                 <details class="concept-reasons">
                   <summary>為什麼會這樣？</summary>
                   <p>白平衡用來校正光源的偏色。同一盞燈下，相機設定高於環境色溫會偏暖，低於環境會偏冷，接近環境時白紙較接近白色。</p>
                 </details>
                 <p class="study-source">講義第 13–16 頁</p>
+                <a class="study-return" href="#study-plan">回複習路線</a>
               </div>
             </details>
             <details id="exposure" class="study-card">
@@ -192,7 +193,7 @@
                   <p>少兩檔，進光量只剩四分之一。</p>
                 </div>
                 <figure class="concept-figure study-addition">
-                  <figcaption><h3>相鄰一格就是一檔</h3></figcaption>
+                  <figcaption><h3>整檔｜每走一格，差 1 檔</h3></figcaption>
                   <table class="exposure-ruler">
                     <thead><tr><td></td><th scope="col">起點</th><th scope="col">走 1 格</th><th scope="col">走 2 格</th></tr></thead>
                     <tbody>
@@ -201,10 +202,16 @@
                     </tbody>
                   </table>
                   <p class="concept-note">往右每格：光圈少一檔，快門補一檔。ISO 固定，三欄亮度相同。</p>
-                  <div class="third-stop" aria-label="從 F4 到 F5.6 共三個三分之一檔">
-                    <strong>F4</strong><span>F4.5</span><span>F5</span><strong>F5.6</strong>
-                  </div>
-                  <p class="concept-note">上表一格是整檔。講義小刻度每格 ⅓ 檔，往右按 3 次才是一檔。ISO 100 → 200 → 400 也是每格一檔。</p>
+                </figure>
+                <figure class="concept-figure study-addition third-stop-figure">
+                  <figcaption><h3>⅓ 檔｜三小步，合成 1 檔</h3><p>以相機設為每格 ⅓ 檔為例。</p></figcaption>
+                  <ol class="third-stop">
+                    <li><strong>F4</strong><small>起點</small></li>
+                    <li><strong>F4.5</strong><small>縮 ⅓ 檔</small></li>
+                    <li><strong>F5</strong><small>縮 ⅔ 檔</small></li>
+                    <li><strong>F5.6</strong><small>縮 1 檔</small></li>
+                  </ol>
+                  <p class="concept-note">從 F4 轉到 F5.6，共轉三小格。</p>
                 </figure>
                 <figure class="concept-figure study-addition">
                   <figcaption><h3>拍攝模式｜誰決定哪個設定？</h3></figcaption>
@@ -231,9 +238,10 @@
                 <details class="concept-reasons">
                   <summary>看 AUTO／P／M 與 ISO 的補法</summary>
                   <p><strong>AUTO</strong> 全自動。<strong>P</strong> 相機搭光圈和快門，你仍可調 ISO、補償等。<strong>M</strong> 光圈、快門和 ISO 可手動設定。</p>
-                  <p>若快門固定，縮小一檔光圈後，可將 ISO 100 提到 200 補回畫面亮度。</p>
+                  <p>若快門固定，縮小一檔光圈後，可將 ISO 100 提到 200 補回畫面亮度。ISO 100 → 200 → 400，每次翻倍補一檔。</p>
                 </details>
                 <p class="study-source">講義第 17–24 頁</p>
+                <a class="study-return" href="#study-plan">回複習路線</a>
               </div>
             </details>
             <details id="lighting" class="study-card">
@@ -272,6 +280,7 @@
                   <p>同一盞燈靠近，對人物看起來更大，陰影邊緣通常更柔。柔光罩或反射可柔化；旗板、遮光板、蜂巢可限制照射範圍。</p>
                 </details>
                 <p class="study-source">講義第 25–41 頁</p>
+                <a class="study-return" href="#study-plan">回複習路線</a>
               </div>
             </details>
             <details id="video-format" class="study-card">
@@ -309,6 +318,7 @@
                   <p>180° 的快門時間＝1 ÷（幀率 × 2）。同樣幀率下，角度越小，曝光時間越短。</p>
                 </div>
                 <p class="study-source">講義第 42–45 頁</p>
+                <a class="study-return" href="#study-plan">回複習路線</a>
               </div>
             </details>
             <details id="framing" class="study-card">
@@ -371,6 +381,7 @@
                   <p class="study-example"><strong>拍人走進教室</strong>｜先用遠景交代地點，再用全身景看動作，最後用中近景看表情。</p>
                 </details>
                 <p class="study-source">講義第 46–55 頁</p>
+                <a class="study-return" href="#study-plan">回複習路線</a>
               </div>
             </details>
             <details id="camera-types" class="study-card">
@@ -413,6 +424,7 @@
                   <dl class="quick-reference"><div><dt>鏡頭</dt><dd>變焦、對焦、手動光圈</dd></div><div><dt>機身</dt><dd>ND 減光、增益、白平衡、快門</dd></div><div><dt>機身輔助</dt><dd>防手震、斑馬紋、色條、時間碼</dd></div><div><dt>收音與播放</dt><dd>收音模式、音軌、音量、播放</dd></div></dl>
                   <p class="study-source">講義第 56–57 頁；實機位置以第 57 頁標示為準。</p>
                 </details>
+                <a class="study-return" href="#study-plan">回複習路線</a>
               </div>
             </details>
           </div>

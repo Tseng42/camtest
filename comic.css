@@ -78,10 +78,17 @@ body { background-image: none; }
 .camera-cutaway { --night: #213044; --text: #fffdf5; --mint: #c9efcf; }
 .mode-auto { background: var(--blue); color: var(--ink); }
 .mode-card .example-frame { height: clamp(58px, 15vw, 110px); }
-.third-stop { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: #fff4cf; border: 1px solid var(--ink); text-align: center; margin-top: 9px; }
-.third-stop > * { padding: 5px 2px; }
-.third-stop > * + * { border-left: 1px dashed #5b5147; }
-.third-stop strong { background: var(--yellow); }
+.third-stop-figure { padding: 10px; border: 1px solid var(--ink); border-radius: 7px; background: #fff8e4; }
+.third-stop { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 0; margin: 8px 0 0; list-style: none; border: 1px solid var(--ink); text-align: center; }
+.third-stop li { display: grid; gap: 1px; padding: 5px 1px; }
+.third-stop li + li { border-left: 1px dashed #5b5147; }
+.third-stop li:last-child { background: var(--yellow); }
+.third-stop small { font-size: .8125rem; }
+.wb-comparison .wb-shot { height: clamp(112px, 30vw, 158px); }
+.wb-settings { position: absolute; z-index: 1; top: 4px; left: 4px; right: 4px; display: grid; color: var(--ink); font-size: .875rem; line-height: 1.35; }
+.wb-settings span { display: block; padding: 1px 2px; background: #fffdf7; text-align: center; white-space: nowrap; }
+.wb-settings span + span { border-top: 1px solid #928b7e; background: #e5f1f7; }
+.study-return { display: inline-flex; align-items: center; min-height: 44px; margin-top: 5px; color: #235674; font-weight: 700; text-underline-offset: 4px; }
 .ev-meter span { background: #f8d994; }
 .ev-meter span:first-child { background: #b8c4d0; }
 .angle-bar { background: linear-gradient(to right, #d2a028 50%, #d2e0e3 50%); }
@@ -127,6 +134,7 @@ body { background-image: none; }
 .missed .review-status { color: var(--red); }
 .level input:checked + span { border-color: var(--ink); }
 @media (max-width: 540px) {
+  .wb-settings { font-size: .75rem; left: 2px; right: 2px; }
   .cover { gap: 6px; padding: 14px 11px; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
   .cover h1 { font-size: clamp(1.65rem, 8vw, 2rem); }
   .cover .comic-button { font-size: .875rem; }
