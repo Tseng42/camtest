@@ -7,7 +7,7 @@
   <meta name="description" content="從零複習攝影期末考：先看圖，再算曝光，最後用一輪自我檢查找出弱點。">
   <title>歐拉夫的攝影教室｜期末複習</title>
   <link rel="stylesheet" href="style.css?v=comic-1">
-  <link rel="stylesheet" href="comic.css?v=3">
+  <link rel="stylesheet" href="comic.css?v=4">
   <script src="questions.js?v=tutorial-1" defer></script>
   <script src="app.js?v=olaf-animation-2" defer></script>
 </head>
@@ -23,8 +23,8 @@
           <div>
             <p class="cover-kicker">攝影期末複習</p>
             <h1 id="home-title" tabindex="-1">跟歐拉夫<br>從零開始</h1>
-            <p>看圖懂觀念，算一題，闔上答案試著說一遍。</p>
-            <a class="comic-button" href="#study-plan">開始 30 分鐘複習</a>
+            <p>先看三張對照圖，再認識相機上的設定。</p>
+            <a class="comic-button" href="#first-steps">零基礎從這裡開始</a>
           </div>
           <figure class="cover-illustration">
             <iframe id="olaf-official-animation" class="olaf-official-animation" data-src="https://giphy.com/embed/z9Ed7UK0uiuQXW8GR5" title="Peanuts 官方動畫：戴藍帽的歐拉夫走路" width="480" height="480" hidden></iframe>
@@ -36,6 +36,39 @@
             </figcaption>
           </figure>
         </div>
+        <section id="first-steps" class="study-plan first-steps" aria-labelledby="first-steps-title">
+          <div class="plan-heading">
+            <div><h2 id="first-steps-title">先看畫面，再記名詞</h2><p>每次只改一個設定，留意哪裡變了。</p></div>
+          </div>
+          <div class="first-steps-body">
+            <figure class="concept-figure">
+              <figcaption><h3>想讓背景模糊？先看光圈</h3></figcaption>
+              <div class="concept-pair">
+                <div class="concept-sample"><div class="example-frame example-portrait portrait-sharp" aria-hidden="true"><span class="portrait-backdrop"></span><span class="portrait-person"></span></div><p><strong>F8</strong><span>背景較清楚</span></p></div>
+                <div class="concept-sample"><div class="example-frame example-portrait portrait-soft" aria-hidden="true"><span class="portrait-backdrop"></span><span class="portrait-person"></span></div><p><strong>F2.8</strong><span>背景較模糊</span></p></div>
+              </div>
+              <p class="concept-note">F 數字越小，光圈開口越大。人像想凸顯人物，可以先試 F2.8。</p>
+            </figure>
+            <figure class="concept-figure">
+              <figcaption><h3>想拍清楚移動的球？先看快門</h3></figcaption>
+              <div class="concept-pair">
+                <div class="concept-sample"><div class="example-frame example-motion motion-slow" aria-hidden="true"><span class="moving-ball"></span></div><p><strong>1/60 秒</strong><span>球有拖影</span></p></div>
+                <div class="concept-sample"><div class="example-frame example-motion motion-fast" aria-hidden="true"><span class="moving-ball"></span></div><p><strong>1/500 秒</strong><span>球的輪廓較清楚</span></p></div>
+              </div>
+              <p class="concept-note">1/500 秒比 1/60 秒短，球在曝光期間移動得更少。</p>
+            </figure>
+            <figure class="concept-figure">
+              <figcaption><h3>想保留現在的光圈和快門，照片還太暗？看 ISO</h3></figcaption>
+              <div class="concept-pair">
+                <div class="concept-sample"><div class="example-frame example-iso iso-low" aria-hidden="true"><span class="night-scene"><i></i></span></div><p><strong>ISO 100</strong><span>較暗</span></p></div>
+                <div class="concept-sample"><div class="example-frame example-iso iso-high" aria-hidden="true"><span class="night-scene"><i></i></span></div><p><strong>ISO 3200</strong><span>較亮，顆粒也較明顯</span></p></div>
+              </div>
+              <p class="concept-note">光圈和快門固定時，提高 ISO 會讓畫面變亮，也可能看見更多雜訊。</p>
+            </figure>
+            <details class="recall-item"><summary>試著說一遍：拍跑步的人，先想哪個設定？</summary><p><strong>快門。</strong>先用較短的曝光時間，例如 1/500 秒，看看能不能拍清楚動作。</p></details>
+            <a class="comic-button" href="#study-plan">接著看 30 分鐘複習路線</a>
+          </div>
+        </section>
         <section id="study-plan" class="study-plan" aria-labelledby="plan-title">
           <div class="plan-heading">
             <div><h2 id="plan-title">30 分鐘考前路線</h2><p>每段先看對照圖，再用自己的話講出差在哪。</p></div>

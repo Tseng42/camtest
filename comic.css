@@ -45,6 +45,10 @@ body { background-image: none; }
 .plan-heading { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 15px 16px; background: var(--mint); border-bottom: 1px solid var(--ink); }
 .plan-heading h2, .study h2 { font-size: clamp(1.35rem, 4vw, 1.65rem); font-weight: 900; }
 .plan-heading p { margin-top: 3px; }
+.first-steps-body { display: grid; gap: 17px; padding: 14px 16px 18px; }
+.first-steps-body .example-frame { height: clamp(72px, 19vw, 122px); }
+.first-steps-body .recall-item, .first-steps-body .comic-button { margin-top: 0; }
+.first-steps-body .comic-button { justify-self: start; }
 .olaf-stamp { flex: 0 0 70px; height: 64px; border: 1.5px solid var(--ink); border-radius: 50%; background: var(--blue) url("olaf-animation.webp") 50% 15% / 140px auto no-repeat; }
 .plan-steps { padding: 0 16px; margin: 0; list-style: none; }
 .plan-steps li { display: grid; align-items: start; grid-template-columns: 5rem 1fr; gap: 12px; padding: 12px 0; }
