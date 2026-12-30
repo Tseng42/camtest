@@ -8,8 +8,11 @@
   <title>歐拉夫的攝影教室｜期末複習</title>
   <link rel="stylesheet" href="style.css?v=comic-1">
   <link rel="stylesheet" href="comic.css?v=5">
+  <link rel="stylesheet" href="paper-review.css?v=1">
   <script src="questions.js?v=tutorial-1" defer></script>
   <script src="app.js?v=olaf-animation-2" defer></script>
+  <script src="paper-data.js?v=1" defer></script>
+  <script src="paper-review.js?v=1" defer></script>
 </head>
 <body>
   <div class="shell">
@@ -24,7 +27,7 @@
             <p class="cover-kicker">攝影期末複習</p>
             <h1 id="home-title" tabindex="-1">跟歐拉夫<br>從零開始</h1>
             <p>先看三張對照圖，再認識相機上的設定。</p>
-            <a class="comic-button" href="#first-steps">零基礎從這裡開始</a>
+            <div class="paper-links"><a class="comic-button" href="#first-steps">零基礎從這裡開始</a><a class="comic-button" href="#little-tips">超簡單小撇步</a><a class="comic-button" href="#paper-review">考卷 40 題</a></div>
           </div>
           <figure class="cover-illustration">
             <iframe id="olaf-official-animation" class="olaf-official-animation" data-src="https://giphy.com/embed/z9Ed7UK0uiuQXW8GR5" title="Peanuts 官方動畫：戴藍帽的歐拉夫走路" width="480" height="480" hidden></iframe>
@@ -36,6 +39,18 @@
             </figcaption>
           </figure>
         </div>
+<section id="little-tips" class="study-plan" aria-labelledby="tips-title">
+  <div class="plan-heading"><div><h2 id="tips-title">跟歐拉夫一起記小撇步</h2><p>一次只看一張小卡，用簡單的話把觀念記起來。</p></div><span class="olaf-stamp" aria-hidden="true"></span></div>
+  <div class="friendly-intro"><p>不懂沒關係，就像在聽小故事。先看圖像和口訣，再打開「考試會怎麼考」。</p><div class="paper-links"><a class="comic-button" href="#paper-review">去練考卷 40 題</a><a class="comic-button" href="#quick-recall">看考前速記</a></div></div>
+  <div id="friendly-tips" class="tip-grid"></div>
+  <details class="cheat-box" id="quick-recall"><summary>⭐ 考前速記：全部口訣看一遍</summary><ul id="cheat-list"></ul></details>
+</section>
+<section id="paper-review" class="study-plan" aria-labelledby="paper-title">
+  <div class="plan-heading"><div><h2 id="paper-title">你的考卷・40 題練習</h2><p>依你提供的考卷整理，選答案後馬上看解析。</p></div><span class="olaf-stamp" aria-hidden="true"></span></div>
+  <div class="paper-content"><p class="paper-note">題目為方便手機閱讀而簡化。圖片題以文字描述；考卷個別題目有疑點或術語歧義，解析會提醒你。</p>
+  <div class="paper-controls"><label>選單元<select id="paper-filter"><option>全部</option><option>基本概念</option><option>白平衡</option><option>動態錄影</option><option>景別與打燈</option></select></label><button type="button" id="paper-wrong" aria-pressed="false">只看答錯的題目</button><button type="button" id="paper-reset">清除作答紀錄</button></div>
+  <p class="paper-progress" id="paper-progress" aria-live="polite"></p><p id="paper-storage" aria-live="polite"></p><div id="paper-list"></div></div>
+</section>
         <section id="first-steps" class="study-plan first-steps" aria-labelledby="first-steps-title">
           <div class="plan-heading">
             <div><h2 id="first-steps-title">先看畫面，再記名詞</h2><p>每次只改一個設定，留意哪裡變了。</p></div>
